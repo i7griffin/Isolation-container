@@ -1,1 +1,6 @@
 Why am i using busybox ?
+busybox basically provides the binary files for the linux commands which we can use to 
+make a isolated container we created to have commands like thse working .
+
+busybox is also very lightweight when compared to others .
+
