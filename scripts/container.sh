@@ -37,6 +37,11 @@ mkdir -p "$ROOTFS/oldroot"
 # gcc -static -o hello hello.c
 # cp hello "$ROOTFS/bin/"
 
+echo "+pids" | sudo tee /sys/fs/cgroup/cgroup.subtree_control
+sudo mkdir -p /sys/fs/cgroup/mini
+echo 10 | sudo tee /sys/fs/cgroup/mini/pids.max
+echo $$ | sudo tee /sys/fs/cgroup/mini/cgroup.procs
+
 # ---- Everything below runs INSIDE the new PID + mount namespace ----
 sudo unshare --pid --mount --fork --mount-proc /bin/sh -c "
   echo '[child] PID inside new namespace:' \$\$
