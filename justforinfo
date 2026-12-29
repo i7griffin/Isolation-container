@@ -13,3 +13,8 @@ since i am doing it for the first time i wanted it to be foolproof.So i used alp
 CGROUPS 
 i used c groups to actually put a limit on the number of processes it can be forked,
 So the complete exhaution of the storage at a particular time instance can be prevented 
+
+
+diff betw capabilities and seccomp 
+capabilities are like the keys you will carry in a office whereas 
+seccomp is a list of actions banned in the office building for all , whatever keys you have .
