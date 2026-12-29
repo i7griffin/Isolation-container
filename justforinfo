@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 Why am i using busybox ?
 busybox basically provides the binary files for the linux commands which we can use to 
 make a isolated container we created to have commands like thse working .
@@ -19,20 +18,3 @@ So the complete exhaution of the storage at a particular time instance can be pr
 diff betw capabilities and seccomp 
 capabilities are like the keys you will carry in a office whereas 
 seccomp is a list of actions banned in the office building for all , whatever keys you have .
-=======
-Why am i using busybox ?
-busybox basically provides the binary files for the linux commands which we can use to 
-make a isolated container we created to have commands like thse working .
-
-busybox is also very lightweight when compared to others .
-
-actually i didnt use busybox for mine even if it is so simple and lightwieght ,
-
-since i am doing it for the first time i wanted it to be foolproof.So i used alpine which is heavy compared to busybix but had a lot of binaries as well 
-
-
-
-CGROUPS 
-i used c groups to actually put a limit on the number of processes it can be forked,
-So the complete exhaution of the storage at a particular time instance can be prevented 
->>>>>>> 51bc5ee (Update isolation container files and add screenshots)
